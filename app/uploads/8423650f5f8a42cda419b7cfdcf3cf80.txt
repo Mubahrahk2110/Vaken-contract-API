@@ -1,0 +1,112 @@
+NON-DISCLOSURE AGREEMENT
+
+Effective Date: 17 December 2026
+
+This Non-Disclosure Agreement ("Agreement") is entered into between:
+
+**Party A (Disclosing Party):** Daniel Okafor  
+Address: 15 Victoria Island Road, Lagos, Nigeria.
+
+AND
+
+**Party B (Receiving Party):** Michael Adeyemi  
+Address: 24 Allen Avenue, Ikeja, Lagos, Nigeria.
+
+Collectively referred to as the "Parties."
+
+## 1. PURPOSE
+
+The Parties intend to discuss a potential business collaboration involving the development of a digital technology platform. During these discussions, confidential information may be disclosed by either Party.
+
+## 2. DEFINITION OF CONFIDENTIAL INFORMATION
+
+Confidential Information includes, but is not limited to:
+
+- Business plans and strategies.
+- Financial information and projections.
+- Customer and supplier information.
+- Software source code and technical documentation.
+- Product designs, concepts and specifications.
+- Marketing strategies and trade secrets.
+- Any information expressly identified as confidential.
+
+## 3. OBLIGATIONS OF THE RECEIVING PARTY
+
+The Receiving Party agrees to:
+
+1. Keep all Confidential Information strictly confidential.
+2. Not disclose such information to unauthorized third parties without prior written consent.
+3. Use the information solely for the agreed business purpose.
+4. Take reasonable precautions to prevent unauthorized access, disclosure or misuse.
+5. Not copy, distribute or reproduce confidential materials except where necessary for the agreed purpose.
+
+## 4. EXCLUSIONS
+
+Confidential Information does not include information that:
+
+- Is already publicly available through no breach of this Agreement.
+- Was lawfully known to the Receiving Party before disclosure.
+- Is independently developed without using Confidential Information.
+- Must be disclosed under applicable law or a valid court order, subject to lawful notice requirements.
+
+## 5. OWNERSHIP OF INFORMATION
+
+All Confidential Information remains the property of the Disclosing Party.
+
+Nothing in this Agreement grants the Receiving Party ownership, intellectual property rights, licences or other rights over the disclosed information.
+
+## 6. DURATION
+
+This Agreement shall commence on the Effective Date and remain in force for a period of three (3) years.
+
+Confidentiality obligations shall continue for three (3) years after termination of the Agreement, except for trade secrets, which shall remain protected for as long as they qualify as trade secrets under applicable law.
+
+## 7. RETURN OR DESTRUCTION OF INFORMATION
+
+Upon written request by the Disclosing Party, the Receiving Party shall return or securely destroy all confidential documents, records and materials in their possession, subject to applicable legal retention requirements.
+
+## 8. BREACH AND REMEDIES
+
+Any unauthorized disclosure, misuse or distribution of Confidential Information may constitute a breach of this Agreement.
+
+The affected Party may seek appropriate legal remedies, including damages and injunctive relief, as permitted by applicable law.
+
+## 9. GOVERNING LAW
+
+This Agreement shall be governed by and interpreted in accordance with the laws of the Federal Republic of Nigeria.
+
+## 10. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire understanding between the Parties concerning confidentiality and supersedes previous discussions or understandings relating to its subject matter.
+
+Any amendment must be made in writing and signed by both Parties.
+
+## 11. SIGNATURES
+
+By signing below, the Parties acknowledge that they have read, understood and agreed to the terms of this Agreement.
+
+**PARTY A – DISCLOSING PARTY**
+
+Full Name: Daniel Okafor
+
+Signature: __________________________
+
+Date: ______________________________
+
+**PARTY B – RECEIVING PARTY**
+
+Full Name: Michael Adeyemi
+
+Signature: __________________________
+
+Date: ______________________________
+
+**WITNESS**
+
+Full Name: __________________________
+
+Address: ____________________________
+
+Signature: __________________________
+
+Date: ______________________________
